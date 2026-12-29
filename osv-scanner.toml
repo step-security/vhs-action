@@ -1,0 +1,3 @@
+[[IgnoredVulns]]
+id = "GHSA-2gwh-2hvc-7qgh"
+reason = "@actions/glob globEscape ReDoS. The action only calls glob.create with a pattern built from the runner temp directory and hard-coded font patterns, and globEscape only runs on process.cwd() or the home directory, never on user input. No fixed version exists."
